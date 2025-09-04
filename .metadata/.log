@@ -1,0 +1,19 @@
+!SESSION 2025-09-04 11:34:36.129 -----------------------------------------------
+eclipse.buildId=Version 1.13.1
+java.version=17.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=macosx, ARCH=x86_64, WS=cocoa, NL=en_US
+Framework arguments:  -keyring /Users/sammeysembourg/.eclipse_keyring
+Command-line arguments:  -os macosx -ws cocoa -arch x86_64 -data /Users/sammeysembourg/Embedded_Systems -keyring /Users/sammeysembourg/.eclipse_keyring
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-09-04 11:34:41.480
+!MESSAGE Log4j2 initialized with config file /Users/sammeysembourg/Embedded_Systems/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-09-04 11:34:45.048
+!MESSAGE Started RMI Server, listening on port 41338
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 4 4 2025-09-04 11:34:45.092
+!MESSAGE ProjectImporter: mdfind -name lsregister didn't returned anything
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-09-04 11:35:29.238
+!MESSAGE Indexed 'Lab_01_Blink_LED' (24 sources, 119 headers) in 6.98 sec: 13,720 declarations; 81,197 references; 3 unresolved inclusions; 74 syntax errors; 178 unresolved names (0.19%)

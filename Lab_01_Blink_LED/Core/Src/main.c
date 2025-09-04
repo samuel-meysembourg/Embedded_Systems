@@ -98,19 +98,19 @@ int main(void)
 
   bool DebounceButton(int times)
   {
-	  // Local Vars
+	  // Local Variables
 	  int buttonPressed = 0;
 	  uint32_t current_time_value = 0;
 	  uint32_t next_check_time = 0;
+	  uint32_t delay = 200;
 
 	  // Main Function Loop
 	  for (int i = 0; i <= times; i++)
 	  {
-		buttonPressed = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_13);						// Poll PIN C13
+		buttonPressed = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_13);				// Poll PIN C13
 		if (buttonPressed == 1)
 		{
-			current_time_value = (__HAL_TIM_GET_COUNTER(&htim2) + 200);
-			next_check_time = (__HAL_TIM_GET_COUNTER(&htim2) + 200);		// Wait 20ms before next check
+			next_check_time = (__HAL_TIM_GET_COUNTER(&htim2) + delay);		// Wait 20ms before next check
 			buttonPressed = 0;
 		}
 		else
@@ -143,7 +143,7 @@ int main(void)
 	  HAL_Delay(1000);
 
 
-
+	  /*
 
 	  // Call button check
 	  if (DebounceButton(4))
@@ -152,7 +152,7 @@ int main(void)
 	  }
 
 
-
+	   */
 
 
 

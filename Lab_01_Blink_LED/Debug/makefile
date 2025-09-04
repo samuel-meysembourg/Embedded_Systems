@@ -60,8 +60,8 @@ all: main-build
 main-build: Lab_01_Blink_LED.elf secondary-outputs
 
 # Tool invocations
-Lab_01_Blink_LED.elf Lab_01_Blink_LED.map: $(OBJS) $(USER_OBJS) /Users/sammeysembourg/STM32CubeIDE/workspace_1.13.1/Lab_01_Blink_LED/STM32L552ZETXQ_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "Lab_01_Blink_LED.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m33 -T"/Users/sammeysembourg/STM32CubeIDE/workspace_1.13.1/Lab_01_Blink_LED/STM32L552ZETXQ_FLASH.ld" --specs=nosys.specs -Wl,-Map="Lab_01_Blink_LED.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Lab_01_Blink_LED.elf Lab_01_Blink_LED.map: $(OBJS) $(USER_OBJS) /Users/sammeysembourg/Embedded_Systems/Lab_01_Blink_LED/STM32L552ZETXQ_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "Lab_01_Blink_LED.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m33 -T"/Users/sammeysembourg/Embedded_Systems/Lab_01_Blink_LED/STM32L552ZETXQ_FLASH.ld" --specs=nosys.specs -Wl,-Map="Lab_01_Blink_LED.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
